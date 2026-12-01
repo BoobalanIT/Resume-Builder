@@ -83,7 +83,7 @@ function exportWord() {
 
           // Professional Summary
           heading("Professional Summary"),
-          new Paragraph({ children: [new TextRun({ text: "Software Developer with nearly 2 years of experience building and maintaining enterprise applications and SaaS solutions. Hands-on experience across frontend development, backend API development, database management, and AI-powered integrations using Angular, Node.js, NestJS, PHP, PostgreSQL, and MongoDB. Contributed to enterprise ERP systems, reusable UI component libraries, embedded analytics solutions, and AI-driven reporting features. Familiar with application deployment, server configuration, and CI/CD workflows.", size: 19 })] }),
+          new Paragraph({ children: [new TextRun({ text: "Software Developer with 2 years of experience building and maintaining enterprise applications and SaaS solutions. Hands-on experience across frontend development, backend API development, database management, and AI-powered integrations using Angular, Node.js, NestJS, PHP, PostgreSQL, and MongoDB. Contributed to enterprise ERP systems, reusable UI component libraries, embedded analytics solutions, and AI-driven reporting features. Familiar with application deployment, server configuration, and CI/CD workflows.", size: 19 })] }),
           blank(),
 
           // Technical Skills
